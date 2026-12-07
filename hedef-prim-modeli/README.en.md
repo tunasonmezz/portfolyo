@@ -1,6 +1,6 @@
 # Sales Target & Incentive Model
 
-<p><a href="README.md"><img src="https://img.shields.io/badge/TR-T%C3%BCrk%C3%A7e-d9dcd6?style=for-the-badge&labelColor=8a9097" alt="Türkçe"></a> <img src="https://img.shields.io/badge/EN-English-0b7a52?style=for-the-badge" alt="English"></p>
+<p><a href="README.md"><kbd><b>TR</b> · Türkçe</kbd></a> <kbd>✅ <b>EN</b> · English</kbd></p>
 
 **Sales Target & Incentive Model** · in-house · Excel · 10–12 sales staff, 4 branches
 
